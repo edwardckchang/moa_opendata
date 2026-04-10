@@ -1,11 +1,10 @@
 from tqdm import tqdm
-import os
 import json
 import locale
 from utils import get_comparison_columns, parse_date_string # 新增導入 parse_date_string
 from logs_handle import logger
 from menu_utils import yes_no_menu
-from json_file_operations import load_minor_info, save_minor_info
+from json_file_operations import load_minor_info
 from database_manager import get_minor_info_data, save_minor_info_to_sql
 
 def sort_list_of_dictionaries(data: list[dict], sort_keys: list[list[str, str]]) -> list[dict]:

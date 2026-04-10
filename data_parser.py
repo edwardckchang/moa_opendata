@@ -5,13 +5,12 @@ import os,re,time
 from typing import Optional
 from datetime import datetime
 from urllib.parse import urlparse, parse_qs, urlencode, urlunparse, urljoin
-from database_manager import delete_all_data_from_table, preserve_old_data_by_date
+from database_manager import preserve_old_data_by_date
 from logs_handle import logger
 from sort_data_by_date import sort_json_file_interactively
 from json_file_operations import save_json_data, load_interruption_info_and_prompt_restore, save_interruption_info
 from utils import clean_table_name, remove_duplicates_from_list_of_dicts
 from menu_utils import handle_save_menu, yes_no_menu
-import pandas as pd
 
 def check_metadata_integrity(metadata: dict, webpage_url: str) -> bool:
     """

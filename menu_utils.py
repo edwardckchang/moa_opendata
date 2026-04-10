@@ -1,5 +1,4 @@
 from logs_handle import logger
-import os
 
 def handle_save_menu(file_path: str, action_description: str, save_action_description: str, name: str = "") -> bool:
     """
